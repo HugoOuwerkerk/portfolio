@@ -88,11 +88,22 @@ export default function Home() {
               />
 
               <ProjectShowcase
+                title="Spoonbook"
+                desc="A recipe box that imports recipes from websites, Instagram, TikTok and photos of cookbook pages. AI makes a draft, you check it before it's saved. Shopping list, cook mode and share links. Not open for sign-ups yet."
+                stack={["React", "Express", "SQLite", "Zod", "Claude API", "Docker"]}
+                link="https://spoonbook.hah-ouw.dev"
+                align="right"
+                image="/spoonbook.jpg"
+                linkLabel="View app"
+                aiTier="ALL"
+              />
+
+              <ProjectShowcase
                 title="Landgasthof Koninghoek"
                 desc="The website for the restaurant I work at. Digital menu, events and job openings, in German, English and Dutch. I tried to get the SEO as right as I could: structured data, hreflang tags and a sitemap."
                 stack={["Astro", "React", "Tailwind", "Docker"]}
                 link="https://www.koninghoek.de"
-                align="right"
+                align="left"
                 image="/koninghoek.jpg"
                 linkLabel="View website"
                 aiTier="HIGH"
@@ -100,10 +111,10 @@ export default function Home() {
 
               <ProjectShowcase
                 title="Puntcode"
-                desc="My one-person software business. I'm trying to move from client websites to my own products, like KraftLab, and to make some money while I'm at it."
+                desc="My one-person software business. I'm trying to move from client websites to my own products, like KraftLab and Spoonbook, and to make some money while I'm at it."
                 stack={["Astro", "React", "TypeScript", "Tailwind"]}
                 link="https://puntcode.de"
-                align="left"
+                align="right"
                 image="/puntcode.jpg"
                 linkLabel="View website"
                 aiTier="MEDIUM"
