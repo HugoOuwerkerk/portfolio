@@ -33,7 +33,7 @@ Single-page portfolio (hero, projects, experience and education, about and skill
 Name: Hugo Ouwerkerk. Honest, dry voice, including about AI use (the per-project AI-tier captions). The "lets AI handle the pixels" line was dropped from About on request. No other visual or identity commitments were made binding.
 
 ## Evidence on Hand
-Live projects with screenshots in `public/`: KraftLab, Landgasthof Koninghoek, Puntcode, ProjectBoard (retired), Platzpionier (shelved). Work history: Emmedy Learning Solutions, Coddin, Landgasthof Koninghoek, Beim Schweinswirt (closed). No testimonials, metrics or client quotes exist; do not invent them.
+Live projects with screenshots in `public/`: KraftLab, Spoonbook (not open for sign-ups yet), Landgasthof Koninghoek, Puntcode, ProjectBoard (retired), Platzpionier (shelved). Work history: Emmedy Learning Solutions, Coddin, Landgasthof Koninghoek, Beim Schweinswirt (closed). No testimonials, metrics or client quotes exist; do not invent them.
 
 ## Product Principles
 - Show what is real and shipped; every claim points to a live site or repository.
